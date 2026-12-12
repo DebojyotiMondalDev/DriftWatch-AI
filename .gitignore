@@ -1,0 +1,34 @@
+
+# Python environments and interpreters
+.venv/
+.python/
+__pycache__/
+*.py[cod]
+
+# Local tooling
+tools/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# ML experiments and generated models
+mlruns/
+mlartifacts/
+models/*.pkl
+models/*.joblib
+
+# Local databases
+*.db
+*.sqlite3
+
+# Development files
+.vscode/
+.idea/
+.pytest_cache/
+.ruff_cache/
+
+# Operating system
+.DS_Store
+Thumbs.db

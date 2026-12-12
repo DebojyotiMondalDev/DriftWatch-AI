@@ -1,0 +1,16 @@
+
+[project]
+name = "driftwatch-ai"
+version = "0.1.0"
+description = "An intelligent ML model monitoring and lifecycle management platform."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py313"
